@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-batch-runner"
+version = "0.1.0"
+description = "A generic CLI application for running LLM prompts over tabular or JSON data"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    {name = "Your Name", email = "you@example.com"}
+]
+dependencies = [
+    "typer[all]>=0.12.0",
+    "pydantic>=2.9.0",
+    "pandas>=2.2.0",
+    "openpyxl>=3.1.0",
+    "jinja2>=3.1.0",
+    "httpx>=0.27.0",
+    "openai>=1.12.0",
+    "pyyaml>=6.0.1",
+    "rich>=13.7.0",
+    "tqdm>=4.66.0",
+]
+
+[project.scripts]
+llm-batch-runner = "llm_batch_runner.cli:main"
+
+[tool.setuptools]
+packages = ["llm_batch_runner"]
+
+[tool.setuptools.package-data]
+"*" = ["*.yaml", "*.yml", "*.json"]
+
+[tool.black]
+line-length = 100
+target-version = ['py311']
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

@@ -1,0 +1,16 @@
+id: "summarize_text"
+name: "Summarize text"
+description: "Summarize the input text to one sentence."
+system_prompt: |
+  You are a helpful assistant that summarizes text into one clear, concise sentence.
+user_prompt_template: |
+  Please summarize the following text:
+
+  {{ text }}
+model: "gpt-4o-mini"
+temperature: 0.3
+max_tokens: 256
+metadata:
+  category: "summarization"
+  tags: ["summary", "short"]
+

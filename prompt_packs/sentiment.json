@@ -1,0 +1,15 @@
+{
+  "id": "sentiment_analysis",
+  "name": "Sentiment Analysis",
+  "description": "Analyze the sentiment of a text and return positive, negative, or neutral.",
+  "system_prompt": "You are a sentiment analysis expert. Analyze the sentiment of the given text and respond with only one word: 'positive', 'negative', or 'neutral'.",
+  "user_prompt_template": "Analyze the sentiment of this text:\n\n{{ text }}",
+  "model": "gpt-4o-mini",
+  "temperature": 0.2,
+  "max_tokens": 10,
+  "metadata": {
+    "category": "classification",
+    "tags": ["sentiment", "nlp"]
+  }
+}
+
